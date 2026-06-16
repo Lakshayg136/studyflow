@@ -87,7 +87,7 @@ studyflow/
 
 ## 👨‍💻 Developer & Author
 
-*   **Lakshay Gupta** — Computer Science student at Chandigarh University & Technical Intern at Maruti Suzuki.
+*   **Lakshay Gupta** — Computer Science student at Chandigarh University.
 *   **Email**: [lakshayg136@gmail.com](mailto:lakshayg136@gmail.com)
 *   **Portfolio**: [personal-portfolio-tau-hazel-19.vercel.app](https://personal-portfolio-tau-hazel-19.vercel.app/)
 
